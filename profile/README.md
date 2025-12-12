@@ -1,11 +1,26 @@
-## Hi there 👋
+# 👋 Bienvenue chez Vitae
 
-Vitae est né d’un constat simple : le soin à domicile tient grâce à l’organisation des infirmiers, pas grâce aux logiciels qui les entourent.
+Vitae est un projet en construction visant à simplifier et sécuriser les usages numériques dans le domaine de la santé.
 
-Nous construisons une plateforme pensée d’abord pour le terrain : des squads d’infirmiers, des tournées qui collent au réel, et une collaboration plus fluide avec les médecins et les institutions. L’objectif n’est pas de tout réinventer, mais de rendre plus lisible et plus serein ce que les équipes font déjà chaque jour.
+Notre ambition est de bâtir une plateforme **fiable, sobre et centrée sur les praticiens et les patients**, en respectant strictement les exigences réglementaires françaises et européennes.
 
-Pour l’instant, ce dépôt raconte surtout le début de l’histoire.  
-Rien n’est figé, tout est en construction – avec une obsession : respecter le temps et l’énergie des soignants.
+## 🌱 Le projet
 
-💌 Envie d’en savoir plus, de tester, ou de contribuer à la réflexion ?  
-N’hésitez pas à nous contacter directement via GitHub ou par les canaux indiqués dans les projets de l’organisation.
+Vitae explore :
+- des parcours médicaux fluides,
+- des outils numériques pensés pour le terrain,
+- une architecture technique moderne, sécurisée et souveraine.
+
+Le projet est encore jeune, mais structuré pour grandir proprement.
+
+## 🤝 Collaborer
+
+Le projet est ouvert aux échanges, idées et collaborations.
+
+👉 N’hésitez pas à nous contacter si vous souhaitez contribuer, échanger ou simplement comprendre la démarche.
+
+---
+
+*Certaines informations techniques et organisationnelles sont volontairement réservées aux membres du projet.*
+
+---
